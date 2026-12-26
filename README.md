@@ -60,7 +60,7 @@ FootballIQ/
 Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/official-samyak/FootballIQ.git
 ```
 
 Install dependencies:
