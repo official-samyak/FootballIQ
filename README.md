@@ -88,3 +88,15 @@ This project uses match-level aggregate statistics rather than event-level data.
 ## Author
 
 Built as a hands-on football analytics and Python data science project.
+
+## Dataset Setup
+
+The original match dataset is not included in this repository.
+
+1. Download the CSV from the original dataset repository.
+2. Create a `data/` folder in the project root.
+3. Place the CSV inside `data/` using its original filename.
+
+The notebook expects the file at:
+
+`data/Scores_and_Fixtures_2024-2025_Barcelona__Champions_League.csv`
